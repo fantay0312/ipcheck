@@ -1,3 +1,5 @@
+
+
 # 🌐 IP 质量检测系统
 
 > 全栈 IP 质量检测与风险分析平台 | 支持多数据源聚合、AI 智能分析、浏览器指纹检测
@@ -255,7 +257,7 @@ server {
 
 **后端**:
 - Node.js 20 (Alpine)
-- Fastify 5.2 (高性能 Web 框架)
+- Fastify 4.24.3 (高性能 Web 框架)
 - Redis 7 (缓存层)
 - Axios (API 聚合)
 
